@@ -107,15 +107,6 @@ The current foundation can:
     permitted-N/A identifiers visible for review, and create a separate
     release-scoped supervisor workbook without editing authoritative inputs.
 
-The current command-line interface only displays help. Intake publication and
-structural, identity/relationship, and scientific validation are available as
-package code, but routine commands, Excel-derived validation, normalization,
-comparison, and website export are not yet implemented. After the reviewed B/C
-cleanup in glossary revision `20260810`, the current snapshot produces 6 errors
-and 57 review warnings. The 3.3a handoff converts those items into 63 supervisor
-review rows and preserves the 15 completed cleanup changes as audit rows without
-changing the workbooks.
-
 ## Permanent identity and reviewed relationships
 
 Names are useful to people but can change. The production join key is therefore
@@ -161,11 +152,6 @@ The repository intentionally tracks:
 - the reviewed reference crosswalk;
 - source code, tests, documentation, and the dependency lockfile.
 
-Later pipeline-generated manifests, snapshots, processed tables, reports, and
-website data use designated generated-data directories. The
-[Git and artifact policy](git_and_artifact_policy.md) records which artifacts
-belong in Git and which are recreated or published elsewhere.
-
 ## Key terms
 
 | Term | Meaning in this project |
@@ -191,22 +177,6 @@ belong in Git and which are recreated or published elsewhere.
 - Read a validation failure before attempting to publish anything.
 - Keep private or supervisor-check fields out of public website exports unless
   the canonical schema explicitly marks them public.
-
-## What comes next
-
-The remaining implementation proceeds in stages:
-
-| Stage | Intended outcome | Status |
-| --- | --- | --- |
-| Bootstrap relationships | Permanent IDs, reviewed joins, Metadata, footnotes, and tracked assets | Complete |
-| Intake and snapshotting | Verify an incoming workbook pair, preserve immutable raw copies, and safely reconcile repeat attempts | Complete as package code; CLI remains later work |
-| Normalization and validation | Structural, identity/relationship, scientific-value, and supervisor-review components are implemented; current post-cleanup data has 6 errors and 57 review warnings; Excel-derived checks, processing, and reports remain | In progress |
-| Comparison and release | Explain changes and orchestrate a complete release | Planned |
-| Website export | Produce deterministic public JSON from allowlisted fields | Planned |
-| Automation and handoff | CI, deployment, enrichment review, and maintainer procedures | Planned |
-
-Until those stages are implemented, the project should not be described as a
-complete one-command release pipeline.
 
 ## Where to read next
 
