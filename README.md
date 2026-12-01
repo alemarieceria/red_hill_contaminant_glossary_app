@@ -4,13 +4,6 @@ The Red Hill Contaminant Glossary is a public reference for searching and explor
 
 _**Disclaimer**: This glossary is intended for general reference only. Information is compiled from publicly available regulatory databases, testing reports, and scientific literature. It does not constitute health, legal, or regulatory advice. Consult official sources and qualified professionals for guidance specific to your situation._
 
-## Project Status
-
-The glossary is under active development. The repository currently includes
-the application foundation, authoritative source workbooks, and a tested Python
-pipeline foundation for permanent contaminant IDs, reviewed reference
-relationships, workbook compatibility, footnotes, and durable registry assets.
-
 ## Application
 
 The public site is a statically generated Next.js application deployed through Cloudflare Pages.
@@ -52,10 +45,7 @@ public/          Static assets and generated public data
 data_pipeline/   Authoritative workbooks and Python pipeline source
 ```
 
-Start with the
-[plain-language pipeline overview](./data_pipeline/docs/pipeline_overview.md),
-then use the [pipeline README](./data_pipeline/README.md) for setup and the
-[Python code tour](./data_pipeline/docs/code_tour.md) for a file-by-file guide.
+Start with the [plain-language pipeline overview](./data_pipeline/docs/pipeline_overview.md), then use the [pipeline README](./data_pipeline/README.md) for setup and the [Python code tour](./data_pipeline/docs/code_tour.md) for a file-by-file guide.
 
 ## Contributing and Corrections
 
